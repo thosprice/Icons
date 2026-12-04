@@ -1,0 +1,79 @@
+html.hub-home2 {
+    background-color: #111;
+
+    /* dark-mode inversion on the main content only */
+    & #divLayoutControllerL2,
+    & body > *:not(:has(#divSideMenu)) {
+        /* popups/dialogs PrimeVue attaches directly to <body> */
+        filter: invert(90%) hue-rotate(180deg) contrast(108%) brightness(120%);
+    }
+
+    /* the menu's wrapper is transparent, so the layout's light background shows below it */
+    & #divLayoutControllerL1 {
+        background-color: #111 !important;
+    }
+
+    /* log level labels: cancel the page inversion */
+    & .log-source {
+        filter: brightness(83.3%) contrast(92.6%) hue-rotate(180deg) contrast(125%) invert(100%) !important;
+    }
+    & .p-button.bg-hubitat-primary-green {
+        /* green action buttons on all pages */
+        background: green !important;
+        border-color: green !important;
+        filter: none !important;
+    }
+
+    /* search box: no colored flash while typing */
+    & .custom-search-input.hubitat-highlight {
+        background-color: #fff !important;
+        /* the box's normal pre-inversion color: shows as dark */
+        transition: none !important;
+        animation: none !important;
+    }
+
+    & .custom-search-input.hubitat-persistent-highlight {
+        background-color: #fff !important;
+        /* the box's normal pre-inversion color: shows as dark */
+        transition: none !important;
+        animation: none !important;
+    }
+
+    & button[aria-label^="Add"] {
+        filter: none !important;
+        --hubitat-primary-green: green !important;
+    }
+
+    /* breadcrumb trail */
+    & .p-breadcrumb .p-menuitem-link,
+    & .p-breadcrumb .p-menuitem-text,
+    & .p-breadcrumb .p-menuitem-separator,
+    & .p-breadcrumb .p-menuitem-separator * {
+        color: #222 !important;
+        opacity: 1 !important;
+    }
+
+    /* split button (dashboard menu): same green, no extra brightening */
+    & .p-splitbutton {
+        --hubitat-primary-green: green;
+        /* custom properties inherit, so both halves get it */
+    }
+    & .p-splitbutton .p-button {
+        filter: none !important;
+    }
+    & .p-button-danger {
+        /* dashboard menu trash icons */
+        filter: none !important;
+        background: #f77 !important;
+        /* dark red → shows as a softer, lighter red */
+    }
+    & .p-button-danger .p-button-icon {
+        /* trash icon */
+        color: #fff !important;
+    }
+    & .text-700 {
+        background-color: #008000 !important;
+        color: #fff !important;
+        filter: none !important;
+    }
+}
