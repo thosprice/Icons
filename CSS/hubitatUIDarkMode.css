@@ -17,58 +17,47 @@ html.hub-home2 {
     & .log-source {
         filter: brightness(83.3%) contrast(92.6%) hue-rotate(180deg) contrast(125%) invert(100%) !important;
     }
-    & .p-button.bg-hubitat-primary-green {
-        /* green action buttons on all pages */
-        background: green !important;
-        border-color: green !important;
-        filter: none !important;
+    
+    & .hubitat-header-chatbot-button,
+    & .hubitat-header-chatbot-button i {
+        background-color: #0d0 !important;
+        color: #444 !important;
     }
-
-    /* search box: no colored flash while typing */
-    & .custom-search-input.hubitat-highlight {
-        background-color: #fff !important;
-        /* the box's normal pre-inversion color: shows as dark */
-        transition: none !important;
-        animation: none !important;
-    }
-
-    & .custom-search-input.hubitat-persistent-highlight {
-        background-color: #fff !important;
-        /* the box's normal pre-inversion color: shows as dark */
-        transition: none !important;
-        animation: none !important;
-    }
-
-    & button[aria-label^="Add"] {
-        filter: none !important;
-        --hubitat-primary-green: green !important;
-    }
-
-    /* breadcrumb trail */
-    & .p-breadcrumb .p-menuitem-link,
-    & .p-breadcrumb .p-menuitem-text,
-    & .p-breadcrumb .p-menuitem-separator,
-    & .p-breadcrumb .p-menuitem-separator * {
-        color: #222 !important;
-        opacity: 1 !important;
-    }
-
-    /* split button (dashboard menu): same green, no extra brightening */
+    
+    & button[aria-label^="Add"],
+    & .p-button.bg-hubitat-primary-green,
     & .p-splitbutton {
-        --hubitat-primary-green: green;
-        /* custom properties inherit, so both halves get it */
+        /* green action buttons on all pages */
+        background: #0a0 !important;
+        border-color: #0a0 !important;
+        color: #111 !important;
+        filter: none !important;
     }
+
     & .p-splitbutton .p-button {
         filter: none !important;
     }
-    & .p-button-danger {
-        /* dashboard menu trash icons */
+
+    /* search box and other highlights: clean up the color, kill the animations 
+        color is pre-inversion: Shows as a light overlay after filtering*/
+    & .p-message-warn,
+    & .custom-search-input.hubitat-highlight,
+    & .custom-search-input.hubitat-persistent-highlight,
+    & .hubitat-highlight-row,
+    & .hubitat-highlight-row > * {
+            background-color: #ddd !important;
+            transition: none !important;
+            animation: none !important;
+        }
+
+        /* dashboard menu trash icons, delete bundle dark red → shows as a softer, lighter red */
+    & .p-button-danger, 
+    & .btn[onclick^="deleteBundle()"] {
         filter: none !important;
         background: #f77 !important;
-        /* dark red → shows as a softer, lighter red */
     }
+        /* trash icon itself, filters to a black color, that reads well */
     & .p-button-danger .p-button-icon {
-        /* trash icon */
         color: #fff !important;
     }
     & .text-700 {
