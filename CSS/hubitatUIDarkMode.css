@@ -3,66 +3,52 @@ html.hub-home2 {
 
     /* dark-mode inversion on the main content only */
     & #divLayoutControllerL2,
-    & body > *:not(:has(#divSideMenu)) {
+    & body > *:not(:has(#divSideMenu))
         /* popups/dialogs PrimeVue attaches directly to <body> */
-        filter: invert(90%) hue-rotate(180deg) contrast(108%) brightness(120%);
-    }
+		{  filter: invert(90%) hue-rotate(180deg) contrast(108%) brightness(120%);  }
 
     /* the menu's wrapper is transparent, so the layout's light background shows below it */
-    & #divLayoutControllerL1 {
-        background-color: #111 !important;
-    }
+    & #divLayoutControllerL1 {  background-color: #111 !important;   }
 
     /* log level labels: cancel the page inversion */
-    & .log-source {
-        filter: brightness(83.3%) contrast(92.6%) hue-rotate(180deg) contrast(125%) invert(100%) !important;
-    }
+    & .log-source 
+		{ filter: brightness(83.3%) contrast(92.6%) hue-rotate(180deg) contrast(125%) invert(100%) !important; }
     
     & .hubitat-header-chatbot-button,
-    & .hubitat-header-chatbot-button i {
-        background-color: #0d0 !important;
-        color: #444 !important;
-    }
+    & .hubitat-header-chatbot-button .i:after { background-color: rgba(0,96,0,.75) !important; }
     
-    & button[aria-label^="Add"],
-    & .p-button.bg-hubitat-primary-green,
-    & .p-splitbutton {
         /* green action buttons on all pages */
-        background: #0a0 !important;
-        border-color: #0a0 !important;
-        color: #111 !important;
-        filter: none !important;
-    }
+    & button[aria-label^="Add"],
+    & button[aria-label^="Save"],
+    & .p-button.bg-hubitat-primary-green,
+    & .p-splitbutton 
+		{  background: #0A0 !important; border-color: #0A0 !important;  color: #111 !important; filter: none !important;  }
 
-    & .p-splitbutton .p-button {
-        filter: none !important;
-    }
+    & .p-splitbutton .p-button { filter: none !important;  }
 
     /* search box and other highlights: clean up the color, kill the animations 
         color is pre-inversion: Shows as a light overlay after filtering*/
     & .p-message-warn,
+    & .p-message-icon,
     & .custom-search-input.hubitat-highlight,
     & .custom-search-input.hubitat-persistent-highlight,
     & .hubitat-highlight-row,
-    & .hubitat-highlight-row > * {
-            background-color: #ddd !important;
-            transition: none !important;
-            animation: none !important;
-        }
+    & .hubitat-highlight-row > * 
+		{  background-color: #DDD !important; transition: none !important;  animation: none !important;  }
+
+    & .p-message-warn,
+    & .p-message-icon
+		{ color:#f77 !important;  }
+
 
         /* dashboard menu trash icons, delete bundle dark red → shows as a softer, lighter red */
     & .p-button-danger, 
-    & .btn[onclick^="deleteBundle()"] {
-        filter: none !important;
-        background: #f77 !important;
-    }
+    & .btn[onclick^="deleteBundle()"] 
+		{ filter: none !important;  background: #F77 !important;  }
         /* trash icon itself, filters to a black color, that reads well */
-    & .p-button-danger .p-button-icon {
-        color: #fff !important;
-    }
-    & .text-700 {
-        background-color: #008000 !important;
-        color: #fff !important;
-        filter: none !important;
-    }
+    & .p-button-danger .p-button-icon 
+		{  color: #DDD !important;  }
+		
+ /*   & .text-700 
+		{ background-color: #fff !important;  color: #000 !important;  filter: none !important;  } */
 }
