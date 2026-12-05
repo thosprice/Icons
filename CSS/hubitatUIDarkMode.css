@@ -49,6 +49,6 @@ html.hub-home2 {
     & .p-button-danger .p-button-icon 
 		{  color: #DDD !important;  }
 		
- /*   & .text-700 
-		{ background-color: #fff !important;  color: #000 !important;  filter: none !important;  } */
+    & .text-700 
+		{ background-color: #fff !important;  color: #000 !important;  filter: none !important;  } 
 }
