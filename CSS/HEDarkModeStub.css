@@ -50,6 +50,7 @@ html {
 		{ color:#f77 !important;  }
 
 	& .p-tag.p-tag-warning,
+	& .p-badge.p-badge-danger,
     & .reliability-warning-icon,
 	& .fontawesome-icon-container.stats-icon-warning,
 	& .filter-indicator
