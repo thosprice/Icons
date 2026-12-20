@@ -15,21 +15,24 @@ html {
 
     /* log level labels: cancel the page inversion */
     & .log-source 
-		{ filter: brightness(83.3%) contrast(92.6%) hue-rotate(180deg) contrast(125%) invert(100%) !important; }
+		{ filter: brightness(100%)  hue-rotate(180deg) contrast(100%) invert(100%) !important; }
+		
+	& .p-chart	
+		{   filter:  hue-rotate(120deg) contrast(100%) invert(100%) !important; background:rgba(255,255,255,0.75) !important; }
+    & .p-splitbutton .p-button { filter: none !important;  }
     
-    & .hubitat-header-chatbot-button,
-    & .hubitat-header-chatbot-button .i:after { background-color: rgba(0,96,0,.75) !important; }
+	& .hubitat-header-chatbot-button,
+    & .hubitat-header-chatbot-button .i:before { background-color:#81bc00 !important; }
     
         /* green action buttons on all pages */
     & button[aria-label^="Add"],
     & button[aria-label^="Save"],
     & .p-button.bg-hubitat-primary-green,
-    & .p-splitbutton 
+    & .p-splitbutton,
+    & .p-button-hubitat-green,
+    & .fontawesome-icon,
+    & .settings-item-icon	
 		{  background: #0A0 !important; border-color: #0A0 !important;  color: #111 !important; filter: none !important;  }
-
-    & .p-splitbutton .p-button { filter: none !important;  }
-	
-	& .p-chart { filter: none !important;  }
 
     /* search box and other highlights: clean up the color, kill the animations 
         color is pre-inversion: Shows as a light overlay after filtering*/
@@ -66,7 +69,4 @@ html {
         /* trash icon itself, filters to a black color, that reads well */
     & .p-button-danger .p-button-icon 
 		{  color: #DDD !important;  }
-		
-    & .p-panel-header .text-700 
-		{ background-color: #fff !important;  color: black !important;  filter: none !important;  } 
 }
