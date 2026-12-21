@@ -6,16 +6,13 @@ html.hub-home2 {
     /* dark-mode inversion on the main content only */
     & #divLayoutControllerL2,
     & body > *:not(:has(#divSideMenu)),
-	& .min-h-screen
-        /* popups/dialogs PrimeVue attaches directly to <body> */
-		{  filter: invert(90%) hue-rotate(180deg) contrast(108%) brightness(120%);  }
+	& .min-h-screen {  filter: invert(90%) hue-rotate(180deg) contrast(108%) brightness(120%);  }  /* popups/dialogs PrimeVue attaches directly to <body> */
 
     /* the menu's wrapper is transparent, so the layout's light background shows below it */
     & #divLayoutControllerL1 {  background-color: #111 !important;   }
 
     /* log level labels: cancel the page inversion */
-    & .log-source 
-		{ filter: brightness(100%)  hue-rotate(180deg) contrast(100%) invert(100%) !important; }
+    & .log-source { filter: brightness(100%)  hue-rotate(180deg) contrast(100%) invert(100%) !important; }
 		
 	& .p-chart	
 		{   filter:  hue-rotate(120deg) contrast(100%) invert(100%) !important; background:rgba(255,255,255,0.75) !important; }
@@ -45,28 +42,25 @@ html.hub-home2 {
 	& .hubitat-feature-badge
 		{  background-color: #DDD !important; transition: none !important;  animation: none !important;  }
 
-	& .hubitat-feature-badge
-		{  color: #444 !important; }
+	& .hubitat-feature-badge	{  color: #444 !important; }
 		
     & .p-message-warn,
-    & .p-message-icon
-		{ color:#f77 !important;  }
+    & .p-message-icon	{ color:#f77 !important;  }
 
 	& .p-tag.p-tag-warning,
 	& .p-badge.p-badge-danger,
     & .reliability-warning-icon,
 	& .fontawesome-icon-container.stats-icon-warning,
-	& .filter-indicator
-		{ background-color:#f77 !important;  }
+	& .filter-indicator	{ background-color:#f77 !important;  }
 		
-	& .p-badge.p-badge-warning
-		{ background-color:cyan !important;  }
+	& .p-badge.p-badge-warning { background-color:cyan !important;  }
 
+    & .he-shrink2,
+    & .he-enlarge2 {color:#ddd !important; background-color:#111 !important;}
+	
         /* dashboard menu trash icons, delete bundle dark red → shows as a softer, lighter red */
     & .p-button-danger, 
-    & .btn[onclick^="deleteBundle()"] 
-		{ filter: none !important;  background: #F77 !important;  }
+    & .btn[onclick^="deleteBundle()"] { filter: none !important;  background: #F77 !important;  }
         /* trash icon itself, filters to a black color, that reads well */
-    & .p-button-danger .p-button-icon 
-		{  color: #DDD !important;  }
+    & .p-button-danger .p-button-icon  {  color: #DDD !important;  }
 }
